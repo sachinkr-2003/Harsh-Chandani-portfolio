@@ -28,7 +28,7 @@ function NewsCard({ article, index = 0, onSelect, forceHalf = false }) {
         delay: index * 0.07,
       }}
       whileHover={{ y: -5 }}
-      className={`group relative rounded-2xl overflow-hidden bg-gradient-to-br ${article.fallbackGradient} min-h-[380px] sm:min-h-[430px] flex flex-col justify-between cursor-pointer text-left w-full shadow-xs hover:shadow-[0_18px_40px_rgba(0,0,0,0.14)] transition-shadow ${colSpanClass}`}
+      className={`group relative rounded-2xl overflow-hidden bg-gradient-to-br ${article.fallbackGradient} min-h-[320px] sm:min-h-[420px] flex flex-col justify-between cursor-pointer text-left w-full shadow-xs hover:shadow-[0_18px_40px_rgba(0,0,0,0.14)] transition-shadow ${colSpanClass}`}
     >
       {!imgError && (
         <img

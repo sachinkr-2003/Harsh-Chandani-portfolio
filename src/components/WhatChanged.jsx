@@ -41,7 +41,7 @@ export default function WhatChanged({ onOpenProject }) {
         {/* Selector List + Colored Experience Card */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-3 items-stretch">
           {/* Left Experience Selector with sliding layoutId pill */}
-          <div className="lg:col-span-3 rounded-2xl bg-[#F4F4F5] p-2 flex flex-col justify-between gap-1">
+          <div className="lg:col-span-3 rounded-2xl bg-[#F4F4F5] p-2 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-1.5">
             {changedData.cases.map((item) => {
               const isActive = item.id === activeCase.id
               return (

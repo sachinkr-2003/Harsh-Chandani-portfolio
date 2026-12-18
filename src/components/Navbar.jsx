@@ -72,12 +72,12 @@ export default function Navbar({ onOpenProject }) {
 
   return (
     <header className="relative w-full">
-      {/* Static top corners */}
+      {/* Static top corners (padded below notch on <640px mobile) */}
       <motion.div
         initial={{ opacity: 0, y: -12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ type: 'spring', stiffness: 260, damping: 24 }}
-        className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-2 flex items-center justify-between"
+        className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-14 sm:pt-4 pb-2 flex items-center justify-between gap-2"
       >
         <motion.a
           whileHover={{ scale: 1.04 }}
@@ -126,7 +126,7 @@ export default function Navbar({ onOpenProject }) {
             onMouseEnter={() => setIsExpanded(true)}
             onMouseLeave={() => setIsExpanded(false)}
             onClick={() => setIsExpanded((prev) => !prev)}
-            className={`pointer-events-auto bg-[#0E0E10] text-white rounded-b-[20px] px-3 py-2 flex items-center gap-2.5 sm:gap-3 cursor-pointer transition-shadow duration-300 ${
+            className={`pointer-events-auto bg-[#0E0E10] text-white rounded-b-[20px] px-3 py-2 flex flex-wrap sm:flex-nowrap items-center justify-center gap-2 sm:gap-3 cursor-pointer transition-shadow duration-300 ${
               isScrolled
                 ? 'shadow-[0_14px_38px_rgba(0,0,0,0.28)] ring-1 ring-white/10'
                 : 'shadow-[0_10px_28px_rgba(0,0,0,0.16)]'

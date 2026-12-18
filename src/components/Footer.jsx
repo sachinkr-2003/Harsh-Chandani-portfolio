@@ -168,7 +168,7 @@ export default function Footer() {
 
         {/* Giant Lavender Wordmark Banner */}
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 mt-3">
-          <div className="rounded-2xl bg-[#C4B5FD] p-5 sm:p-8 flex flex-col justify-between min-h-[260px] sm:min-h-[340px] overflow-hidden">
+          <div className="rounded-2xl bg-[#C4B5FD] p-5 sm:p-8 flex flex-col justify-between min-h-[200px] sm:min-h-[320px] overflow-hidden">
             <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 my-auto">
               {/* Animated Giant harsh™ wordmark */}
               <motion.div

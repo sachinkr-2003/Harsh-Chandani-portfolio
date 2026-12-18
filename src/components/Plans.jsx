@@ -155,7 +155,7 @@ export default function Plans({ onOpenProject }) {
                 key={plan.id}
                 whileHover={{ y: -4 }}
                 transition={{ type: 'spring', stiffness: 260, damping: 24 }}
-                className="rounded-2xl p-6 sm:p-7 relative overflow-hidden flex flex-col justify-between min-h-[470px]"
+                className="rounded-2xl p-6 sm:p-7 relative overflow-hidden flex flex-col justify-between min-h-[420px] sm:min-h-[470px] hover:shadow-[0_16px_38px_rgba(0,0,0,0.08)] transition-shadow"
                 style={{ backgroundColor: plan.bg, color: plan.textColor }}
               >
                 <div className="relative z-10 max-w-[360px]">
@@ -279,7 +279,7 @@ export default function Plans({ onOpenProject }) {
                 </div>
 
                 {/* Pixel Tree Illustration */}
-                <div className="hidden sm:block absolute bottom-0 right-2 sm:right-5 pointer-events-none">
+                <div className="absolute bottom-0 right-1 sm:right-5 pointer-events-none opacity-25 sm:opacity-100">
                   <PixelTree variant={plan.treeVariant} />
                 </div>
               </motion.div>

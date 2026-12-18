@@ -37,7 +37,7 @@ function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen bg-white text-[#111111]">
+      <div className="min-h-screen bg-white text-[#111111] overflow-x-clip relative">
         <CustomCursor />
         <ScrollProgressLine />
         <Navbar onOpenProject={() => setIsProjectOpen(true)} />

@@ -9,7 +9,7 @@ function CursorTag({ name, bg, textColor, Avatar, className = '', drift = {} }) 
     <motion.div
       animate={drift}
       transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
-      className={`hidden md:inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold shadow-[0_6px_18px_rgba(0,0,0,0.14)] select-none pointer-events-none border border-white/60 ${className}`}
+      className={`hidden lg:inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold shadow-[0_6px_18px_rgba(0,0,0,0.14)] select-none pointer-events-none border border-white/60 ${className}`}
       style={{ backgroundColor: bg, color: textColor }}
     >
       <svg
@@ -117,7 +117,7 @@ export default function StudioBento() {
               textColor="#831843"
               Avatar={JonasAvatar}
               drift={{ x: [0, -7, 7, 0], y: [0, -9, 3, 0] }}
-              className="absolute -right-24 top-[42%]"
+              className="absolute right-2 xl:-right-10 top-[42%]"
             />
           </div>
 
@@ -157,14 +157,14 @@ export default function StudioBento() {
               <motion.div
                 whileHover={{ y: -3 }}
                 transition={{ type: 'spring', stiffness: 280, damping: 24 }}
-                className="md:col-span-7 bg-[#C4B5FD] rounded-2xl p-5 sm:p-6 flex flex-col justify-between min-h-[240px] relative overflow-hidden"
+                className="md:col-span-7 bg-[#C4B5FD] rounded-2xl p-5 sm:p-6 flex flex-col justify-between min-h-[240px] relative overflow-hidden hover:shadow-[0_14px_34px_rgba(0,0,0,0.08)] transition-shadow"
               >
                 <div className="flex items-start justify-between gap-2">
                   <span className="text-5xl sm:text-[54px] font-semibold tracking-tight leading-none text-[#111111]">
                     {stats.shops.value}
                   </span>
 
-                  <span className="inline-flex items-center gap-2 rounded-full bg-white pl-1.5 pr-3 py-1 text-[12px] font-medium text-[#111111] shadow-xs">
+                  <span className="inline-flex items-center gap-2 rounded-full bg-white pl-1.5 pr-3 py-1 text-[11px] sm:text-[12px] font-medium text-[#111111] shadow-xs">
                     <img
                       src={stats.shops.projectThumb}
                       alt=""
@@ -177,7 +177,7 @@ export default function StudioBento() {
                   </span>
                 </div>
 
-                <div className="flex items-end justify-between gap-4 mt-6">
+                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mt-6">
                   <div className="flex flex-col gap-3">
                     <div className="flex flex-wrap items-center gap-1.5">
                       {stats.shops.cities.map((city) => (
@@ -202,7 +202,7 @@ export default function StudioBento() {
                   </div>
 
                   {/* Animated Bar Chart 22 -> 26 */}
-                  <div className="flex items-end gap-1.5 h-[135px] shrink-0 pt-2">
+                  <div className="flex items-end gap-1.5 h-[105px] sm:h-[135px] shrink-0 pt-2">
                     {stats.shops.bars.map((bar, idx) => (
                       <motion.div
                         key={idx}
@@ -311,14 +311,14 @@ export default function StudioBento() {
               <motion.div
                 whileHover={{ y: -3 }}
                 transition={{ type: 'spring', stiffness: 280, damping: 24 }}
-                className="md:col-span-8 bg-[#F9A8D4] rounded-2xl p-5 sm:p-6 flex flex-col justify-between min-h-[230px] relative overflow-hidden"
+                className="md:col-span-8 bg-[#F9A8D4] rounded-2xl p-5 sm:p-6 flex flex-col justify-between min-h-[230px] relative overflow-hidden hover:shadow-[0_14px_34px_rgba(0,0,0,0.08)] transition-shadow"
               >
                 <div className="flex items-start justify-between gap-2">
                   <span className="text-5xl sm:text-[54px] font-semibold tracking-tight leading-none text-[#111111]">
                     {stats.tickets.value}
                   </span>
 
-                  <span className="inline-flex items-center gap-2 rounded-full bg-white pl-1.5 pr-3 py-1 text-[12px] font-medium text-[#111111] shadow-xs">
+                  <span className="inline-flex items-center gap-2 rounded-full bg-white pl-1.5 pr-3 py-1 text-[11px] sm:text-[12px] font-medium text-[#111111] shadow-xs">
                     <span className="w-5 h-5 rounded-full bg-[#111111] flex items-center justify-center">
                       <span className="w-2 h-2 rounded-full bg-[#F43F5E]" />
                     </span>
@@ -329,7 +329,7 @@ export default function StudioBento() {
                   </span>
                 </div>
 
-                <div className="flex items-end justify-between gap-4 mt-4">
+                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mt-4">
                   <div className="flex flex-col gap-3">
                     <span className="inline-flex w-fit rounded-full bg-white px-3 py-1 text-[11px] font-medium text-[#111111]">
                       {stats.tickets.pill}

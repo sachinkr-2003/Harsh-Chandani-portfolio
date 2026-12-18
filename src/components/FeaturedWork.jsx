@@ -273,7 +273,7 @@ export default function FeaturedWork({ onOpenProject }) {
           project={tallProject}
           index={0}
           onSelect={setSelectedProject}
-          className="lg:col-span-8 min-h-[420px] sm:min-h-[520px] lg:h-[640px]"
+          className="lg:col-span-8 min-h-[340px] sm:min-h-[500px] lg:h-[640px]"
         />
 
         {/* Right Stacked Cards */}
@@ -284,7 +284,7 @@ export default function FeaturedWork({ onOpenProject }) {
               project={project}
               index={idx + 1}
               onSelect={setSelectedProject}
-              className="flex-1 min-h-[250px]"
+              className="flex-1 min-h-[220px] sm:min-h-[250px]"
             />
           ))}
         </div>

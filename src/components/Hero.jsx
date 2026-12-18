@@ -63,10 +63,20 @@ export default function Hero({ onOpenProject }) {
   return (
     <section
       id="home"
-      className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 pb-4 flex flex-col justify-between min-h-[calc(100vh-58px)]"
+      className="relative max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-4 sm:pt-14 pb-5 flex flex-col justify-between min-h-[calc(100vh-88px)] sm:min-h-[calc(100vh-58px)]"
     >
+      {/* Ultra-subtle ambient pastel glow */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-10 right-0 w-80 h-80 rounded-full bg-[#C4B5FD]/15 blur-3xl -z-10"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-12 -left-10 w-72 h-72 rounded-full bg-[#FCE068]/20 blur-3xl -z-10"
+      />
+
       {/* Top white breathing room matching reference */}
-      <div className="flex-1 min-h-[48px] sm:min-h-[84px]" />
+      <div className="hidden sm:block flex-1 min-h-[40px] lg:min-h-[76px]" />
 
       {/* Main Hero Word-Tile Block */}
       <div className="my-auto py-4">
@@ -292,7 +302,7 @@ export default function Hero({ onOpenProject }) {
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.5, duration: 0.45 }}
-        className="pt-2 pb-1 grid grid-cols-2 lg:grid-cols-4 gap-3 text-[12px] sm:text-[13px] items-center"
+        className="pt-4 pb-1 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3 text-[12px] sm:text-[13px] items-center"
       >
         <div className="flex items-center gap-2">
           <span className="text-[#8A8A8E]">Base</span>

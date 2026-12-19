@@ -1,3 +1,4 @@
+import bauhausAbstract from '../assets/bauhaus-abstract.jpg'
 import brandBannersArt from '../assets/brand-banners-art.jpg'
 import freshBusCampaign from '../assets/fresh-bus-campaign.jpg'
 import genaiArt from '../assets/genai-art.jpg'
@@ -16,10 +17,12 @@ export const siteConfig = {
   email: 'harsh.gisolutions@gmail.com',
   phone: '+91 7777883050',
   canvaPortfolioUrl: 'https://ranjankumar-url.my.canva.site/harsh-chandani',
+  // Set profilePhoto to Harsh's real headshot/avatar path (e.g. '/avatar.jpg') once provided
+  profilePhoto: '',
   navLinks: [
     { id: 'home', label: 'Home', href: '#home', dotColor: '#C4B5FD' },
     { id: 'work', label: 'Work', href: '#work', dotColor: '#FCE068' },
-    { id: 'studio', label: 'About', href: '#studio', dotColor: '#F9A8D4' },
+    { id: 'skills', label: 'Skills', href: '#skills', dotColor: '#F9A8D4' },
     { id: 'changed', label: 'Experience', href: '#changed', dotColor: '#93C5FD' },
   ],
   ctaLabel: "Let's talk",
@@ -34,8 +37,8 @@ export const featuredProjects = [
   {
     id: 'fresh-bus',
     title: 'Fresh Bus',
-    client: 'AI Videos & Campaigns',
-    category: 'Lead Designer • Sep 26 – Present',
+    client: 'AI Ads & UGC Videos',
+    category: 'Lead Designer • Sep 2026 – Present',
     filterTag: 'AI Videos',
     categoryEmoji: '🎬',
     categoryBg: '#C4B5FD',
@@ -44,25 +47,25 @@ export const featuredProjects = [
     titleText: '#FFFFFF',
     titleSubText: '#C7D2FE',
     metricEmoji: '🚌',
-    metricText: 'UGC Videos & Brand Visuals',
-    badgeRight: 'Gen AI + Social',
+    metricText: 'AI Imagery & UGC Production',
+    badgeRight: 'Campaign',
     image: freshBusCampaign,
     fallbackGradient: 'from-[#1E1B4B] via-[#312E81] to-[#1E293B]',
     layout: 'tall',
     summary:
-      'Leading the design team at Fresh Bus Pvt Ltd (Hyderabad) to craft realistic AI advertising visuals, UGC video shoots, promotional campaign creatives, and consistent social media storytelling.',
+      'Leading a team of designers at Fresh Bus Private Limited (Hyderabad) to craft realistic AI advertising imagery, UGC video shoots, promotional campaign creatives, and cohesive social media branding.',
     tools: ['Midjourney', 'OpenArt', 'Figma', 'Photoshop', 'CapCut'],
     deliverables: [
-      'Realistic AI ad imagery & campaign concepts',
-      'End-to-end UGC video production & reels',
-      'Daily social posts, stories & brand promos',
+      'Realistic AI images for advertising & storytelling',
+      'End-to-end UGC video production & brand reels',
+      'Social posts, stories & promotional campaigns',
     ],
   },
   {
     id: 'sanaphomz',
     title: 'Sanaphomz',
     client: 'Real Estate AI Reels',
-    category: 'AI Video & Creatives • 2025–26',
+    category: 'AI Video & Creatives • 2025–2026',
     filterTag: 'AI Videos',
     categoryEmoji: '🎥',
     categoryBg: '#FCE068',
@@ -77,19 +80,19 @@ export const featuredProjects = [
     fallbackGradient: 'from-[#B45309] via-[#92400E] to-[#78350F]',
     layout: 'stacked',
     summary:
-      'Produced AI-generated real estate marketing videos and demographic-targeted property creatives using advanced prompt engineering across OpenArt, Higgsfield, and Adobe Firefly.',
+      'Created AI-generated marketing videos and demographic-tailored property visuals for real estate campaigns using OpenArt, Higgsfield, and Adobe Firefly.',
     tools: ['OpenArt', 'Higgsfield', 'Firefly', 'Sora', 'VN Editor'],
     deliverables: [
-      'Prompt-engineered property marketing AI videos',
-      'Demographic-personalized ad creatives',
-      'Social media property launch campaigns',
+      'Prompt-engineered property marketing videos',
+      'Targeted social media property creatives',
+      'AI-powered listing & brand campaign concepts',
     ],
   },
   {
     id: 'odigma-brands',
-    title: 'Rediff.com & 30+ Brands',
+    title: 'Rediff.com & 30+ Clients',
     client: 'Banners & Social Media',
-    category: 'Odigma Consultancy • 2024–25',
+    category: 'Odigma Consultancy • 2024–2025',
     filterTag: 'Banners',
     categoryEmoji: '🎨',
     categoryBg: '#FCE068',
@@ -99,23 +102,22 @@ export const featuredProjects = [
     titleSubText: '#71717A',
     metricEmoji: '⚡',
     metricText: '30+ Clients • Banners & Ads',
-    badgeRight: 'Social + Ads',
-    image: brandBannersArt,
+    badgeRight: 'Design',
+    image: bauhausAbstract,
     fallbackGradient: 'from-[#0284C7] via-[#0369A1] to-[#0C4A6E]',
     layout: 'stacked',
     summary:
-      'Led creative design production for Rediff.com and delivered high-converting web banners, social media campaigns, and AI-assisted visual assets across 30+ multi-industry clients.',
+      'Led creative design production for Rediff.com and crafted high-performing banners, social media creatives, and digital campaigns for over 30 clients across multiple industries.',
     tools: ['Photoshop', 'Illustrator', 'Figma', 'Midjourney', 'Canva'],
     deliverables: [
-      'Flagship creative production for Rediff.com',
-      'Multi-size display banners & campaign sets',
-      'Consistent social visual identity systems',
+      'Creative production & social assets for Rediff.com',
+      'Multi-format display banners & digital ad sets',
+      'Traditional design blended with AI workflows',
     ],
   },
 ]
 
-export const archiveProjects = [
-  ...featuredProjects,
+export const moreProjects = [
   {
     id: 'myglamm',
     title: 'MyGlamm',
@@ -130,11 +132,11 @@ export const archiveProjects = [
     titleSubText: '#71717A',
     metricEmoji: '✨',
     metricText: 'Social & Product Creatives',
-    badgeRight: 'D2C Beauty',
+    badgeRight: 'Beauty D2C',
     image: genaiArt,
     fallbackGradient: 'from-[#831843] via-[#500724] to-[#1F0914]',
     summary:
-      'Created high-impact digital creative assets, social media campaign visuals, and prompt-driven product storytelling concepts for MyGlamm.',
+      'Designed digital creative assets, social media campaign graphics, and AI-assisted product storytelling visuals for MyGlamm.',
     tools: ['Photoshop', 'Illustrator', 'Midjourney', 'Canva'],
     deliverables: [
       'Launch banners & social feed creatives',
@@ -146,7 +148,7 @@ export const archiveProjects = [
     id: 'plum',
     title: 'Plum Goodness',
     client: 'Branding & Social',
-    category: 'Freelance • Brand Visuals',
+    category: 'Freelance • Brand Systems',
     filterTag: 'Branding',
     categoryEmoji: '🍇',
     categoryBg: '#C4B5FD',
@@ -160,7 +162,7 @@ export const archiveProjects = [
     image: brandBannersArt,
     fallbackGradient: 'from-[#4C1D95] via-[#3B0764] to-[#1E1B4B]',
     summary:
-      'Designed cohesive digital assets, brand visual systems, and engaging social media creatives tailored to Plum Goodness audiences.',
+      'Developed cohesive brand visual assets, social media templates, and clean digital campaigns tailored for Plum Goodness audiences.',
     tools: ['Figma', 'Illustrator', 'Photoshop', 'ChatGPT'],
     deliverables: [
       'Social media design templates & kits',
@@ -183,10 +185,10 @@ export const archiveProjects = [
     metricEmoji: '🚀',
     metricText: 'Campaigns & AI Visuals',
     badgeRight: 'Travel D2C',
-    image: freshBusCampaign,
+    image: bauhausAbstract,
     fallbackGradient: 'from-[#0369A1] via-[#075985] to-[#0C4A6E]',
     summary:
-      'Delivered end-to-end brand campaign visuals, banner systems, and AI-generated lifestyle concepts for Nasher Miles.',
+      'Delivered end-to-end brand campaign visuals, e-commerce banners, and AI-generated lifestyle concepts for Nasher Miles.',
     tools: ['Photoshop', 'Midjourney', 'Firefly', 'Affinity Designer'],
     deliverables: [
       'E-commerce & marketplace banners',
@@ -196,10 +198,12 @@ export const archiveProjects = [
   },
 ]
 
+export const archiveProjects = [...featuredProjects, ...moreProjects]
+
 export const allWorkCta = {
   label: 'All work',
   count: '06',
-  thumb: genaiArt,
+  thumb: bauhausAbstract,
 }
 
 export const studioData = {
@@ -209,7 +213,7 @@ export const studioData = {
       value: '30+',
       projectBadge: 'Odigma + Freelance',
       projectTag: 'Brands',
-      projectThumb: brandBannersArt,
+      projectThumb: bauhausAbstract,
       cities: [
         { name: 'MyGlamm', count: 'Assets' },
         { name: 'Plum', count: 'Social' },
@@ -233,9 +237,9 @@ export const studioData = {
     },
     awards: {
       value: '5',
-      badges: ['Google', 'Out Skill', 'Skill India'],
+      badges: ['Google', 'Outskill', 'Skill India'],
       title: 'Verified Certifications',
-      subtitle: 'AI Mastermind, ChatGPT & Digital Marketing.',
+      subtitle: 'AI Generative Mastermind, ChatGPT & Marketing.',
     },
     tickets: {
       value: '4+ yrs',
@@ -243,7 +247,7 @@ export const studioData = {
       projectTag: '2022–26',
       pill: 'Willing to Relocate: Yes',
       title: 'Graphic design & AI creative journey',
-      subtitle: 'From branding systems to leading design teams',
+      subtitle: 'From brand identities to leading design teams',
       beforeLabel: '2022 Start',
       beforeValue: 'Brand',
       afterLabel: '2026 Lead',
@@ -253,30 +257,72 @@ export const studioData = {
   teamCard: {
     heading: 'Design craft,\nAI speed.',
     description:
-      'BA in Marketing (MATS University). Fluent in English, Hindi, Punjabi & Sindhi. Combining traditional art direction with generative AI workflows.',
-    buttonLabel: 'Explore Experience',
-    members: [
+      'BA in Marketing (MATS University, Raipur). Combining artistic storytelling, typography, and prompt engineering to craft memorable brand visuals.',
+    buttonLabel: 'Explore Skills',
+    highlights: [
       {
-        id: 'design',
-        name: 'Design Skills',
-        role: 'Branding, Logo, Print, Typography, Layout, UI/UX, Creative Direction',
-        status: '9 core visual disciplines',
+        id: 'art',
+        label: 'Art Direction',
+        detail: 'Abstract visual storytelling, brand guidelines & typography',
+        status: 'Creative Graphic Designer',
       },
       {
-        id: 'genai',
-        name: 'Gen AI Skills',
-        role: 'Prompt Engineering, AI Images & Videos, Demographic Personalization',
-        status: 'OpenArt, Firefly, Midjourney, Higgsfield',
+        id: 'ai',
+        label: 'Generative AI',
+        detail: 'Prompt engineering for realistic AI images & video reels',
+        status: 'Gen AI & Prompt Expert',
       },
       {
-        id: 'tools',
-        name: 'Tools & Video',
-        role: 'Figma, Photoshop, Illustrator, Canva, Sora, CapCut, VEED, HeyGen',
-        status: 'End-to-end graphics & UGC reels',
-        hasPdf: true,
+        id: 'lead',
+        label: 'Team Leadership',
+        detail: 'Guiding designers at Fresh Bus for timely brand delivery',
+        status: 'Lead Designer • Hyderabad',
       },
     ],
   },
+}
+
+export const skillsData = {
+  heading: 'Skills & Tools',
+  count: '16',
+  subtitle: 'Separated cleanly — design craft,\ngenerative AI workflows & software stack.',
+  designSkills: [
+    'Branding & Identity Design',
+    'Social Media Design',
+    'Logo Design',
+    'Print Design',
+    'Visual Storytelling',
+    'Typography',
+    'Layout Design',
+    'Creative Direction',
+    'UI/UX Fundamentals',
+  ],
+  genAiSkills: [
+    'Prompt Engineering',
+    'AI Image Generation',
+    'AI Video Generation',
+    'AI Content Creation',
+    'Demographic Personalization',
+    'AI-Assisted Creative Workflows',
+  ],
+  tools: [
+    { id: 'photoshop', name: 'Adobe Photoshop', category: 'Design' },
+    { id: 'illustrator', name: 'Adobe Illustrator', category: 'Design' },
+    { id: 'figma', name: 'Figma', category: 'Design' },
+    { id: 'canva', name: 'Canva', category: 'Design' },
+    { id: 'affinity', name: 'Affinity Designer', category: 'Design' },
+    { id: 'chatgpt', name: 'ChatGPT', category: 'Gen AI' },
+    { id: 'midjourney', name: 'Midjourney', category: 'Gen AI' },
+    { id: 'openart', name: 'OpenArt', category: 'Gen AI' },
+    { id: 'firefly', name: 'Adobe Firefly', category: 'Gen AI' },
+    { id: 'higgsfield', name: 'Higgsfield', category: 'Gen AI' },
+    { id: 'gemini', name: 'Google Gemini', category: 'Gen AI' },
+    { id: 'sora', name: 'Sora', category: 'Video' },
+    { id: 'capcut', name: 'CapCut', category: 'Video' },
+    { id: 'vn', name: 'VN Editor', category: 'Video' },
+    { id: 'veed', name: 'VEED', category: 'Video' },
+    { id: 'heygen', name: 'HeyGen', category: 'Video' },
+  ],
 }
 
 export const servicesData = {
@@ -289,8 +335,8 @@ export const servicesData = {
       title: 'Brand & Identity',
       emoji: '🎨',
       cta: 'See brand work',
-      previewImage: brandBannersArt,
-      sampleBrands: ['Plum Goodness', 'MyGlamm', 'Hofgut'],
+      previewImage: bauhausAbstract,
+      sampleBrands: ['Plum Goodness', 'MyGlamm', 'Nasher Miles'],
       tools: ['Figma', 'Illustrator', 'Photoshop', 'Affinity Designer'],
       highlight:
         'Complete visual identity systems including custom wordmarks, typography scales, color rules, and print-ready brand guidelines.',
@@ -381,36 +427,32 @@ export const servicesData = {
 }
 
 export const clientsData = {
-  heading: 'Brands & Stack',
-  count: '12',
-  subtitle: 'Click any brand or AI tool to see the work.',
-  spotlightHeading: 'Brands & Creative Stack',
+  heading: 'Brands worked with',
+  count: '08',
+  subtitle: 'Click any brand to inspect the collaboration.',
+  spotlightHeading: 'Brands & Collaborations',
   defaultClientId: 'fresh-bus',
   clients: [
-    { id: 'fresh-bus', name: 'Fresh Bus Pvt Ltd', job: 'Lead Designer • AI Images, UGC Videos & Social', tags: ['Lead Role', 'AI Ads', 'UGC Video'], emoji: '🚌', accentBg: '#FCE068' },
-    { id: 'sanaphomz', name: 'Sanaphomz', job: 'Sr. Graphic & AI Video Creator • Real Estate', tags: ['AI Reels', 'OpenArt', 'Higgsfield'], emoji: '🏠', accentBg: '#A5D8FF' },
-    { id: 'rediff', name: 'Rediff.com', job: 'Creative Production & Social Visual Assets', tags: ['Odigma', 'Social', 'Banners'], emoji: '🌐', accentBg: '#F9A8D4' },
+    { id: 'fresh-bus', name: 'Fresh Bus Pvt Ltd', job: 'Lead Designer • AI Ads, UGC Videos & Social', tags: ['Mobility', 'AI Videos', 'Lead Role'], emoji: '🚌', accentBg: '#FCE068' },
+    { id: 'sanaphomz', name: 'Sanaphomz', job: 'Sr. Graphic & AI Video Creator • Real Estate', tags: ['Real Estate', 'OpenArt', 'Higgsfield'], emoji: '🏠', accentBg: '#A5D8FF' },
+    { id: 'rediff', name: 'Rediff.com', job: 'Creative Production & Social Visual Assets', tags: ['Media Flagship', 'Social', 'Banners'], emoji: '🌐', accentBg: '#F9A8D4' },
     { id: 'myglamm', name: 'MyGlamm', job: 'Digital Creative Assets & Beauty Campaigns', tags: ['Beauty D2C', 'Campaigns', 'Social'], emoji: '💄', accentBg: '#FBCFE8' },
-    { id: 'plum', name: 'Plum Goodness', job: 'Social Media Creatives & Brand Graphics', tags: ['Branding', 'Skincare', 'Guidelines'], emoji: '🍇', accentBg: '#C4B5FD' },
+    { id: 'plum', name: 'Plum Goodness', job: 'Social Media Creatives & Brand Graphics', tags: ['Skincare D2C', 'Branding', 'Guidelines'], emoji: '🍇', accentBg: '#C4B5FD' },
     { id: 'nasher', name: 'Nasher Miles', job: 'Brand Campaigns & Promotional Visuals', tags: ['Travel D2C', 'Banners', 'AI Visuals'], emoji: '🧳', accentBg: '#FCE068' },
-    { id: 'odigma', name: 'Odigma (30+ Clients)', job: 'Banners, Social Media & Digital Campaigns', tags: ['30+ Clients', 'Display Ads', 'Bangalore'], emoji: '⚡', accentBg: '#A5D8FF' },
-    { id: 'midjourney', name: 'Midjourney & Firefly', job: 'Photorealistic AI Advertising & Key Visuals', tags: ['Prompting', 'AI Images', 'Ad Shoots'], emoji: '🎨', accentBg: '#DDD6FE' },
-    { id: 'higgsfield', name: 'Higgsfield & OpenArt', job: 'Generative AI Video & Motion Storytelling', tags: ['AI Video', 'Motion', 'Real Estate'], emoji: '🎬', accentBg: '#FCE068' },
-    { id: 'sora', name: 'Sora & HeyGen', job: 'Next-Gen AI Video Production & Avatars', tags: ['AI Avatars', 'Sora', 'CapCut'], emoji: '🎥', accentBg: '#A5D8FF' },
-    { id: 'adobe', name: 'Photoshop & Illustrator', job: 'Typography, Print, Logos & Layout Craft', tags: ['Wordmarks', 'Print', 'Key Visuals'], emoji: '✒️', accentBg: '#F9A8D4' },
-    { id: 'figma', name: 'Figma & Affinity', job: 'UI/UX Fundamentals, Design Systems & Grids', tags: ['Design Systems', 'UI/UX', 'Grids'], emoji: '📐', accentBg: '#DCFCE7' },
+    { id: 'odigma', name: 'Odigma Consultancy', job: 'Banners, Social Media & 30+ Brand Campaigns', tags: ['30+ Clients', 'Display Ads', 'Bangalore'], emoji: '⚡', accentBg: '#A5D8FF' },
+    { id: 'freelance', name: 'D2C & Studio Clients', job: 'Logos, Brand Systems & AI Video Concepts', tags: ['End-to-End', 'Identity', '2022–2024'], emoji: '✨', accentBg: '#DCFCE7' },
   ],
 }
 
 export const changedData = {
-  heading: 'Experience',
+  heading: 'Work Experience',
   count: '04',
   subtitle: 'All experience till now — from Bhilai\nand Bangalore to Hyderabad.',
   cases: [
     {
       id: 'fresh-bus',
       brand: 'Fresh Bus Pvt Ltd',
-      project: 'Lead Designer • Sep 26 – Present',
+      project: 'Lead Designer • Sep 2026 – Present',
       person: 'Hyderabad, Telangana',
       role: 'Lead Designer • Sep 2026 – Present',
       cta: 'Discuss this role',
@@ -421,19 +463,19 @@ export const changedData = {
       highlightText: '#FFFFFF',
       barColor: '#3730A3',
       barTrack: '#DDD6FE',
-      quoteBefore: '“Leading a team of designers to ship ',
+      quoteBefore: '“Guiding a design team to deliver ',
       quoteHighlight: 'realistic AI advertising visuals, UGC videos',
-      quoteAfter: ' and high-impact social campaigns with consistent brand quality.”',
+      quoteAfter: ' and promotional social campaigns with consistent brand quality.”',
       metrics: [
-        { label: 'Leadership', value: 'Team Lead', sub: 'Quality & timely delivery', progress: 95, alignRight: true },
-        { label: 'AI & Video', value: 'AI + UGC', sub: 'Ads, stories & reels', progress: 92, alignRight: false },
+        { label: 'Team Guidance', value: 'Lead Role', sub: 'Quality & timely delivery', progress: 95, alignRight: true },
+        { label: 'AI & UGC Video', value: 'AI + UGC', sub: 'Ads, stories & reels', progress: 92, alignRight: false },
         { label: 'Social Brand', value: 'Daily', sub: 'Posts, promos & campaigns', progress: 90, alignRight: false },
       ],
     },
     {
       id: 'sanaphomz',
       brand: 'Sanaphomz',
-      project: 'Sr. Graphic & AI Video • Oct 25 – Sep 26',
+      project: 'Sr. Graphic & AI Video • Oct 2025 – Sep 2026',
       person: 'Hyderabad, Telangana',
       role: 'Senior Graphic Designer & AI Video Creator',
       cta: 'Discuss this role',
@@ -444,19 +486,19 @@ export const changedData = {
       highlightText: '#FCE068',
       barColor: '#422006',
       barTrack: '#FEF08A',
-      quoteBefore: '“Built AI-generated real estate marketing videos and property creatives using ',
+      quoteBefore: '“Created AI-generated real estate marketing videos and property creatives using ',
       quoteHighlight: 'OpenArt, Higgsfield, and Firefly',
-      quoteAfter: ' tailored to target buyers.”',
+      quoteAfter: ' tailored to target audiences.”',
       metrics: [
         { label: 'AI Video Stack', value: '3 Tools', sub: 'OpenArt, Higgsfield, Firefly', progress: 90, alignRight: false },
-        { label: 'Domain', value: 'Real Estate', sub: 'Property listings & promos', progress: 88, alignRight: false },
-        { label: 'Workflow', value: 'Prompts', sub: 'Audience-tailored visuals', progress: 92, alignRight: false },
+        { label: 'Industry Focus', value: 'Real Estate', sub: 'Property listings & promos', progress: 88, alignRight: false },
+        { label: 'Personalization', value: 'Prompts', sub: 'Audience-tailored content', progress: 92, alignRight: false },
       ],
     },
     {
       id: 'odigma',
       brand: 'Odigma Consultancy',
-      project: 'Graphic Designer • Sep 24 – Oct 25',
+      project: 'Graphic Designer • Sep 2024 – Oct 2025',
       person: 'Bangalore, Karnataka',
       role: 'Graphic Designer • Sep 2024 – Oct 2025',
       cta: 'Discuss this role',
@@ -471,7 +513,7 @@ export const changedData = {
       quoteHighlight: 'Rediff.com and 30+ clients',
       quoteAfter: ', combining traditional graphic craft with AI-assisted workflows.”',
       metrics: [
-        { label: 'Scale', value: '30+ Clients', sub: 'Multi-industry campaigns', progress: 94, alignRight: false },
+        { label: 'Client Scale', value: '30+ Clients', sub: 'Multi-industry campaigns', progress: 94, alignRight: false },
         { label: 'Flagship Account', value: 'Rediff.com', sub: 'Social visual production', progress: 90, alignRight: false },
         { label: 'Deliverables', value: 'Banners', sub: 'Social creatives & ad sets', progress: 88, alignRight: false },
       ],
@@ -479,7 +521,7 @@ export const changedData = {
     {
       id: 'freelance',
       brand: 'Freelance Designer',
-      project: 'Brand & AI Visuals • Jan 22 – Sep 24',
+      project: 'Brand & AI Visuals • Jan 2022 – Sep 2024',
       person: 'Bhilai, Chhattisgarh',
       role: 'Freelance Graphic Designer • Jan 2022 – Sep 2024',
       cta: 'Discuss this role',
@@ -490,9 +532,9 @@ export const changedData = {
       highlightText: '#FFFFFF',
       barColor: '#0C4A6E',
       barTrack: '#CBE8FF',
-      quoteBefore: '“Partnered with top D2C brands including ',
+      quoteBefore: '“Partnered with leading D2C brands including ',
       quoteHighlight: 'MyGlamm, Plum, and Nasher Miles',
-      quoteAfter: ' on logos, brand guidelines, and AI video concepts.”',
+      quoteAfter: ' on complete branding systems, logos, and AI video concepts.”',
       metrics: [
         { label: 'D2C Brands', value: '3 Major', sub: 'MyGlamm, Plum, Nasher Miles', progress: 91, alignRight: false },
         { label: 'Systems', value: 'End-to-End', sub: 'Logos, guidelines & social', progress: 89, alignRight: false },
@@ -580,25 +622,25 @@ export const plansData = {
       ],
     },
   ],
-  footerNote: 'BA in Marketing (MATS University, Raipur, 2010–2013) • Willing to Relocate: Yes.',
+  footerNote: 'Bachelor of Arts in Marketing — MATS University, Raipur (2010–2013) • Willing to Relocate: Yes.',
   footerPrompt: 'Ready to collaborate on your next campaign?',
   footerCta: 'Start a project ↗',
 }
 
 export const newsData = {
-  heading: 'Certifications & Focus',
+  heading: 'Certifications',
   count: '05',
-  subtitle: 'Verified credentials in Gen AI,\nPrompting & Digital Marketing.',
+  subtitle: 'Verified credentials in Generative AI,\nPrompting & Digital Marketing.',
   allNewsLabel: 'All 05 Certs',
   articles: [
     {
       id: 'ai-mastermind',
-      tag: 'Out Skill • Oct 2025',
+      tag: 'Outskill • Oct 2025',
       tagEmoji: '🧠',
       month: 'Oct 2025',
       day: '20',
       titleLines: ['AI Generative', 'Mastermind'],
-      brand: 'Out Skill',
+      brand: 'Outskill',
       readTime: '20 Oct 2025',
       pillBg: '#C4B5FD',
       pillText: '#312E81',
@@ -607,7 +649,7 @@ export const newsData = {
       fallbackGradient: 'from-[#312E81] via-[#1E1B4B] to-[#0F172A]',
       wide: true,
       summary:
-        'Completed intensive AI Generative Mastermind Certification covering advanced prompt engineering, AI image/video pipelines, and commercial creative automation.',
+        'Completed the AI Generative Mastermind Certification (20 October 2025) covering advanced prompt engineering, AI image/video pipelines, and creative automation.',
       skills: ['Prompt Engineering', 'AI Image & Video Pipelines', 'Creative Automation'],
     },
     {
@@ -641,21 +683,21 @@ export const newsData = {
       pillBg: '#FCE068',
       pillText: '#3F2E00',
       dotColor: '#111111',
-      image: brandBannersArt,
+      image: bauhausAbstract,
       fallbackGradient: 'from-[#92400E] via-[#78350F] to-[#451A03]',
       wide: false,
       summary:
-        'Foundations of Digital Marketing & E-Commerce by Google on Coursera, bridging conversion-focused visual design with online brand growth.',
+        'Foundation of Digital Marketing & E-Commerce by Google on Coursera, bridging conversion-focused visual design with online brand growth.',
       skills: ['E-Commerce Creatives', 'Performance Banners', 'Audience Funnels'],
     },
     {
       id: 'skill-india-nsdc',
-      tag: 'Skill India & NSDC',
+      tag: 'Skill India & N.S.D.C.',
       tagEmoji: '🇮🇳',
       month: 'Jul 2024',
       day: '15',
       titleLines: ['Digital Marketing', 'Certification'],
-      brand: 'Skill India & N.S.D.C',
+      brand: 'Skill India & N.S.D.C. India',
       readTime: 'July 2024',
       pillBg: '#F9A8D4',
       pillText: '#6B1239',
@@ -664,7 +706,7 @@ export const newsData = {
       fallbackGradient: 'from-[#831843] via-[#500724] to-[#1F0914]',
       wide: false,
       summary:
-        'National Skill Development Corporation (N.S.D.C India) & Skill India certified training in digital marketing strategy and campaign execution.',
+        'Certified in Digital Marketing by Skill India & N.S.D.C. India, covering digital campaign strategy and brand execution.',
       skills: ['Social Campaigns', 'Brand Growth', 'Digital Strategy'],
     },
     {
@@ -683,52 +725,8 @@ export const newsData = {
       fallbackGradient: 'from-[#0C4A6E] via-[#075985] to-[#0F172A]',
       wide: false,
       summary:
-        '5-month hands-on Digital Marketing Course Certification covering ad creatives, social media management, and performance optimization.',
+        'Comprehensive Digital Marketing Course Certification (15 February – 15 July) covering ad creatives, social media management, and campaign optimization.',
       skills: ['Ad Creatives', 'Social Media Management', 'Campaign Analytics'],
-    },
-  ],
-}
-
-export const rightNowData = {
-  heading: 'Right now',
-  subtitle: 'Current availability & creative focus in Hyderabad.',
-  availabilityPill: 'Open to Collabs',
-  nextSlotLabel: 'Active Highlight',
-  months: [
-    { id: 'fresh-bus', name: 'Fresh Bus', status: 'Lead • Present', detail: 'Lead Designer @ Fresh Bus (Hyderabad) — AI ads, UGC & social', type: 'next' },
-    { id: 'sanaphomz', name: 'Sanaphomz', status: 'AI Videos', detail: 'Sr. Graphic & AI Video Creator — OpenArt, Higgsfield & Firefly', type: 'free' },
-    { id: 'odigma', name: 'Odigma', status: '30+ Clients', detail: 'Graphic Designer (Bangalore) — Multi-industry campaigns', type: 'free' },
-    { id: 'rediff', name: 'Rediff.com', status: 'Social Assets', detail: 'Led creative design production & social visual assets', type: 'free' },
-    { id: 'myglamm', name: 'MyGlamm', status: 'Digital', detail: 'Beauty D2C digital assets & promotional social campaigns', type: 'free' },
-    { id: 'plum', name: 'Plum', status: 'Creatives', detail: 'Brand guidelines, social creatives & identity systems', type: 'free' },
-    { id: 'nasher', name: 'Nasher', status: 'Campaigns', detail: 'Travel brand campaign visuals & marketplace banners', type: 'free' },
-    { id: 'mats', name: 'MATS Univ.', status: 'BA Marketing', detail: 'Bachelor of Arts in Marketing, Raipur (2010–2013)', type: 'free' },
-  ],
-  studioImage: brandBannersArt,
-  deskSlides: [
-    {
-      index: '01 / 03',
-      icon: '🎬',
-      title: 'AI-powered UGC & ad videos for brands',
-      step: 'OpenArt, Higgsfield & Sora',
-      week: 'Video & Motion',
-      dotsFilled: 5,
-    },
-    {
-      index: '02 / 03',
-      icon: '🖼️',
-      title: 'Promotional banners & campaign visuals',
-      step: 'Midjourney, Firefly & Photoshop',
-      week: 'Banners & Ads',
-      dotsFilled: 4,
-    },
-    {
-      index: '03 / 03',
-      icon: '🎨',
-      title: 'Social media systems & brand identity',
-      step: 'Figma, Illustrator & Canva',
-      week: 'Brand Systems',
-      dotsFilled: 6,
     },
   ],
 }
@@ -750,7 +748,7 @@ export const contactFooterData = {
   pages: [
     { label: 'Home', href: '#home', active: true },
     { label: 'Work', href: '#work', count: '06' },
-    { label: 'About', href: '#studio' },
+    { label: 'Skills', href: '#skills', count: '16' },
     { label: 'Experience', href: '#changed', count: '04' },
   ],
   socials: [
@@ -762,5 +760,5 @@ export const contactFooterData = {
   phone: '+91 7777883050',
   tagline: 'Graphic Designer, Gen AI Expert\n& Prompt Engineer.',
   copyright: '© 2026 Harsh Chandani',
-  legalLinks: ['Design', 'Gen AI', 'Video'],
+  legalLinks: ['Work', 'Skills', 'Experience'],
 }

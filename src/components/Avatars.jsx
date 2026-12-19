@@ -1,49 +1,59 @@
+import { siteConfig } from '../data/portfolioData'
+
 export function NicoAvatar({ className = 'w-full h-full' }) {
+  if (siteConfig.profilePhoto) {
+    return (
+      <img
+        src={siteConfig.profilePhoto}
+        alt={siteConfig.fullName}
+        className={`${className} object-cover`}
+      />
+    )
+  }
+
   return (
-    <svg viewBox="0 0 120 120" className={className} aria-hidden="true">
+    <svg viewBox="0 0 120 120" className={className} aria-label={siteConfig.fullName}>
+      <rect width="120" height="120" rx="22" fill="#FCE068" />
+      {/* Minimal artistic backdrop shape */}
+      <circle cx="94" cy="24" r="14" fill="#FDE68A" />
+      <circle cx="26" cy="96" r="18" fill="#FACC15" opacity="0.5" />
       {/* Hair back */}
       <path
-        d="M28 52c-2-18 11-34 32-34s34 16 32 34c-2 6-5 10-8 12H36c-3-2-6-6-8-12z"
-        fill="#3B2314"
+        d="M32 54c0-20 12-32 28-32s28 12 28 32v10H32V54z"
+        fill="#1F1A17"
       />
-      {/* Neck */}
-      <rect x="49" y="82" width="22" height="22" rx="10" fill="#D9A787" />
+      {/* Neck & clean black designer tee */}
+      <path d="M24 120c2-18 16-26 36-26s34 8 36 26H24z" fill="#111111" />
+      <rect x="50" y="80" width="20" height="18" rx="9" fill="#CFA07E" />
       {/* Ears */}
-      <circle cx="31" cy="64" r="7" fill="#D9A787" />
-      <circle cx="89" cy="64" r="7" fill="#D9A787" />
+      <circle cx="33" cy="63" r="6.5" fill="#CFA07E" />
+      <circle cx="87" cy="63" r="6.5" fill="#CFA07E" />
       {/* Face */}
       <path
-        d="M33 56c0-16 12-26 27-26s27 10 27 26c0 20-10 36-27 36S33 76 33 56z"
-        fill="#E5B596"
+        d="M35 55c0-15 11-25 25-25s25 10 25 25c0 19-10 34-25 34S35 74 35 55z"
+        fill="#DBA986"
       />
-      {/* Curly hair front */}
+      {/* Clean styled hair */}
       <path
-        d="M30 48c0-14 13-28 30-28s30 14 30 28c-4-7-10-10-16-8-5-6-13-6-18-1-6-3-14-1-18 4-3-1-6 1-8 5z"
-        fill="#2E1A0E"
+        d="M33 48c1-15 13-26 27-26s26 11 27 26c-4-7-12-11-27-11s-23 4-27 11z"
+        fill="#181412"
       />
-      <circle cx="40" cy="30" r="6" fill="#2E1A0E" />
-      <circle cx="52" cy="24" r="7" fill="#2E1A0E" />
-      <circle cx="67" cy="24" r="7" fill="#2E1A0E" />
-      <circle cx="79" cy="31" r="6" fill="#2E1A0E" />
       {/* Eyebrows */}
-      <path d="M40 52c4-3 9-3 13 0" stroke="#2B180D" strokeWidth="3.2" strokeLinecap="round" fill="none" />
-      <path d="M67 52c4-3 9-3 13 0" stroke="#2B180D" strokeWidth="3.2" strokeLinecap="round" fill="none" />
+      <path d="M41 51c4-2.5 9-2.5 13 0" stroke="#181412" strokeWidth="3" strokeLinecap="round" fill="none" />
+      <path d="M66 51c4-2.5 9-2.5 13 0" stroke="#181412" strokeWidth="3" strokeLinecap="round" fill="none" />
       {/* Eyes */}
-      <ellipse cx="47" cy="60" rx="4.5" ry="3.8" fill="#FFFFFF" />
-      <ellipse cx="73" cy="60" rx="4.5" ry="3.8" fill="#FFFFFF" />
-      <circle cx="47.5" cy="60" r="2.6" fill="#2B180D" />
-      <circle cx="73.5" cy="60" r="2.6" fill="#2B180D" />
-      <circle cx="48.5" cy="59" r="0.9" fill="#FFFFFF" />
-      <circle cx="74.5" cy="59" r="0.9" fill="#FFFFFF" />
+      <ellipse cx="47.5" cy="59" rx="4.2" ry="3.5" fill="#FFFFFF" />
+      <ellipse cx="72.5" cy="59" rx="4.2" ry="3.5" fill="#FFFFFF" />
+      <circle cx="48" cy="59" r="2.4" fill="#181412" />
+      <circle cx="73" cy="59" r="2.4" fill="#181412" />
       {/* Nose */}
-      <path d="M58 60c0 6-2 9 2 10 3 0 4-2 3-4" stroke="#C48E6D" strokeWidth="2.2" strokeLinecap="round" fill="none" />
-      {/* Mustache & goatee */}
-      <path d="M49 74c5-2 17-2 22 0" stroke="#3B2314" strokeWidth="2.4" strokeLinecap="round" fill="none" />
-      <path d="M53 84c4 3 10 3 14 0" stroke="#3B2314" strokeWidth="2.6" strokeLinecap="round" fill="none" />
-      {/* Mouth */}
-      <path d="M52 77c4 2.5 12 2.5 16 0" stroke="#A66552" strokeWidth="2.4" strokeLinecap="round" fill="none" />
-      {/* Beauty mark */}
-      <circle cx="42" cy="70" r="1.2" fill="#5A3928" />
+      <path d="M59 58c0 5-1.5 8 1.5 9" stroke="#B98360" strokeWidth="2.2" strokeLinecap="round" fill="none" />
+      {/* Smile */}
+      <path d="M51 74c5 4 13 4 18 0" stroke="#8C4E3E" strokeWidth="2.6" strokeLinecap="round" fill="none" />
+      {/* Subtle designer glasses */}
+      <rect x="39" y="53" width="17" height="12" rx="4" stroke="#181412" strokeWidth="2.1" fill="none" />
+      <rect x="64" y="53" width="17" height="12" rx="4" stroke="#181412" strokeWidth="2.1" fill="none" />
+      <line x1="56" y1="58" x2="64" y2="58" stroke="#181412" strokeWidth="2.1" />
     </svg>
   )
 }

@@ -250,7 +250,7 @@ function ProjectDetailModal({ project, onClose, onStartSimilar }) {
 }
 
 export default function FeaturedWork({ onOpenProject }) {
-  const [showAll, setShowAll] = useState(false)
+  const [showAll, setShowAll] = useState(true)
   const [activeFilter, setActiveFilter] = useState('All')
   const [selectedProject, setSelectedProject] = useState(null)
 
@@ -298,12 +298,10 @@ export default function FeaturedWork({ onOpenProject }) {
           whileHover={{ scale: 1.04, y: -2 }}
           whileTap={{ scale: 0.97 }}
           transition={{ type: 'spring', stiffness: 320, damping: 20 }}
-          data-cursor={showAll ? 'Collapse ↑' : 'Expand 06 ↓'}
-          data-cursor-color="#FCE068"
           className="bg-[#111111] text-white rounded-full pl-7 pr-6 py-3.5 inline-flex items-center gap-3.5 shadow-[0_14px_30px_rgba(0,0,0,0.14)] hover:bg-neutral-900 cursor-pointer"
         >
           <span className="text-[22px] sm:text-[28px] font-semibold tracking-tight leading-none">
-            {showAll ? 'Hide work' : allWorkCta.label}
+            {allWorkCta.label}
           </span>
 
           <span className="relative w-12 h-9 rounded-full overflow-hidden bg-[#312E81] shrink-0 flex items-center justify-center border border-white/15">

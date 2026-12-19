@@ -86,67 +86,16 @@ function ClientLogoMark({ id, large = false }) {
           </span>
         </div>
       )
-    case 'midjourney':
-      return (
-        <div className={`inline-flex flex-col items-center ${sizeClass}`}>
-          <span className="inline-flex items-center gap-1.5 rounded-lg bg-white border border-neutral-300 px-2.5 py-1.5 text-[11px] font-bold text-[#111111] leading-none shadow-2xs">
-            <span className="text-[#8B5CF6]">✦</span>
-            <span>Midjourney</span>
-          </span>
-          <span className="mt-1.5 text-[10px] font-medium text-neutral-600">
-            + Adobe Firefly
-          </span>
-        </div>
-      )
-    case 'higgsfield':
-      return (
-        <div className={`inline-flex flex-col items-center ${sizeClass}`}>
-          <span className="inline-flex items-center gap-1.5 rounded-lg bg-white border border-neutral-300 px-2.5 py-1.5 text-[11px] font-bold text-[#111111] leading-none shadow-2xs">
-            <span className="w-2 h-2 rounded-full bg-amber-500" />
-            <span>Higgsfield</span>
-          </span>
-          <span className="mt-1.5 text-[10px] font-medium text-neutral-600">
-            + OpenArt
-          </span>
-        </div>
-      )
-    case 'sora':
-      return (
-        <div className={`inline-flex flex-col items-center ${sizeClass}`}>
-          <span className="rounded-lg bg-[#18181B] text-white px-3 py-1.5 text-[12px] font-bold tracking-tight leading-none">
-            Sora AI
-          </span>
-          <span className="mt-1.5 text-[10px] font-medium text-neutral-600">
-            + HeyGen &amp; VEED
-          </span>
-        </div>
-      )
-    case 'adobe':
-      return (
-        <div className={`inline-flex flex-col items-center ${sizeClass}`}>
-          <div className="inline-flex items-center gap-1">
-            <span className="rounded-md bg-[#001E36] text-[#31A8FF] px-2 py-1 text-[11px] font-black leading-none">
-              Ps
-            </span>
-            <span className="rounded-md bg-[#330000] text-[#FF9A00] px-2 py-1 text-[11px] font-black leading-none">
-              Ai
-            </span>
-          </div>
-          <span className="mt-1.5 text-[10px] font-medium text-neutral-600">
-            Adobe Creative
-          </span>
-        </div>
-      )
-    case 'figma':
+    case 'freelance':
     default:
       return (
         <div className={`inline-flex flex-col items-center ${sizeClass}`}>
-          <span className="inline-flex items-center gap-1.5 rounded-lg bg-white border border-neutral-300 px-3 py-1.5 text-[12px] font-bold text-[#111111] leading-none shadow-2xs">
-            <span className="w-2 h-2 rounded-full bg-gradient-to-tr from-[#F24E1E] via-[#A259FF] to-[#0ACF83]" />
-            <span>Figma</span>
+          <span className="inline-flex items-center gap-1.5 rounded-lg bg-[#111111] text-white px-3 py-1.5 text-[11px] font-bold tracking-tight leading-none">
+            <span>✦</span>
+            <span>D2C &amp; Studio</span>
           </span>
           <span className="mt-1.5 text-[10px] font-medium text-neutral-600">
-            + Affinity
+            Brand Systems
           </span>
         </div>
       )
@@ -248,7 +197,7 @@ export default function Clients({ onOpenProject }) {
             </AnimatePresence>
           </div>
 
-          {/* Right 12 Logo Tiles */}
+          {/* Right 8 Brand Tiles (4x2 balanced grid) */}
           <div className="lg:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-2.5">
             {clientsData.clients.map((client) => {
               const isSelected = client.id === activeClient.id
@@ -256,13 +205,11 @@ export default function Clients({ onOpenProject }) {
                 <motion.button
                   key={client.id}
                   type="button"
-                  data-cursor="Inspect ↗"
-                  data-cursor-color={client.accentBg}
                   whileHover={{ scale: 1.03, y: -2 }}
                   whileTap={{ scale: 0.97 }}
                   onClick={() => setSelectedId(client.id)}
                   aria-label={`Select ${client.name}`}
-                  className="relative rounded-xl min-h-[108px] p-4 flex items-center justify-center cursor-pointer bg-[#F4F4F5] overflow-hidden"
+                  className="relative rounded-xl min-h-[156px] p-4 flex items-center justify-center cursor-pointer bg-[#F4F4F5] overflow-hidden"
                 >
                   {isSelected && (
                     <motion.span

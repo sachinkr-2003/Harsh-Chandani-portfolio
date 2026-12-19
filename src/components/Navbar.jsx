@@ -24,11 +24,11 @@ export default function Navbar({ onOpenProject }) {
     const handleScroll = () => {
       const y = window.scrollY + 180
       const contactEl = document.getElementById('contact')
-      const rightNowEl = document.getElementById('right-now')
       const newsEl = document.getElementById('news')
       const plansEl = document.getElementById('plans')
       const changedEl = document.getElementById('changed')
       const clientsEl = document.getElementById('clients')
+      const skillsEl = document.getElementById('skills')
       const servicesEl = document.getElementById('services')
       const studioEl = document.getElementById('studio')
       const workEl = document.getElementById('work')
@@ -36,30 +36,30 @@ export default function Navbar({ onOpenProject }) {
       if (contactEl && y >= contactEl.offsetTop) {
         setActiveNav('changed')
         setNotchContext(null)
-      } else if (rightNowEl && y >= rightNowEl.offsetTop) {
-        setActiveNav('studio')
-        setNotchContext({ title: 'Hyderabad', sub: 'Open for collabs' })
       } else if (newsEl && y >= newsEl.offsetTop) {
-        setActiveNav('studio')
+        setActiveNav('skills')
         setNotchContext({ title: 'Certifications', sub: '05 verified' })
       } else if (plansEl && y >= plansEl.offsetTop) {
-        setActiveNav('studio')
+        setActiveNav('changed')
         setNotchContext({ title: 'Work with me', sub: '4+ yrs experience', icon: '✨' })
       } else if (changedEl && y >= changedEl.offsetTop) {
         setActiveNav('changed')
-        setNotchContext({ title: 'Fresh Bus', sub: 'Lead Designer' })
+        setNotchContext({ title: 'Experience', sub: '04 roles' })
       } else if (clientsEl && y >= clientsEl.offsetTop) {
-        setActiveNav('studio')
-        setNotchContext({ title: 'Brands & Stack', sub: 'MyGlamm, Plum, Rediff' })
+        setActiveNav('skills')
+        setNotchContext({ title: 'Brands', sub: 'MyGlamm, Plum, Rediff' })
+      } else if (skillsEl && y >= skillsEl.offsetTop) {
+        setActiveNav('skills')
+        setNotchContext({ title: 'Skills & Tools', sub: '16 platforms' })
       } else if (servicesEl && y >= servicesEl.offsetTop) {
-        setActiveNav('studio')
-        setNotchContext({ title: 'What I craft', sub: 'AI Videos & Banners' })
+        setActiveNav('skills')
+        setNotchContext({ title: 'What I craft', sub: 'Design & Gen AI' })
       } else if (studioEl && y >= studioEl.offsetTop) {
-        setActiveNav('studio')
+        setActiveNav('skills')
         setNotchContext(null)
       } else if (workEl && y >= workEl.offsetTop) {
         setActiveNav('work')
-        setNotchContext({ title: 'Fresh Bus', sub: 'AI Videos & Social' })
+        setNotchContext({ title: 'Selected Work', sub: '06 projects' })
       } else {
         setActiveNav('home')
         setNotchContext(null)

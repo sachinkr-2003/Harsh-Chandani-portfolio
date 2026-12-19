@@ -58,15 +58,15 @@ function BrandMarks() {
 
 export default function StudioBento() {
   const { stats, teamCard, whoDoesWhatLabel } = studioData
-  const [activeMemberId, setActiveMemberId] = useState('genai')
+  const [activeId, setActiveId] = useState('ai')
 
-  const activeMember =
-    teamCard.members.find((m) => m.id === activeMemberId) ?? teamCard.members[1]
+  const activeHighlight =
+    teamCard.highlights.find((h) => h.id === activeId) ?? teamCard.highlights[1]
 
-  const memberAvatarMap = {
-    design: NicoAvatar,
-    genai: LeaAvatar,
-    tools: JonasAvatar,
+  const highlightAvatarMap = {
+    art: NicoAvatar,
+    ai: LeaAvatar,
+    lead: JonasAvatar,
   }
 
   return (
@@ -393,17 +393,17 @@ export default function StudioBento() {
               </p>
             </div>
 
-            {/* Interactive Skill Group Switcher with sliding layoutId pill */}
+            {/* Interactive Focus Switcher with sliding layoutId pill */}
             <div className="my-6 flex flex-col gap-1.5">
-              {teamCard.members.map((member) => {
-                const isActive = member.id === activeMemberId
-                const Avatar = memberAvatarMap[member.id]
+              {teamCard.highlights.map((item) => {
+                const isActive = item.id === activeId
+                const Avatar = highlightAvatarMap[item.id]
 
                 return (
                   <button
-                    key={member.id}
+                    key={item.id}
                     type="button"
-                    onClick={() => setActiveMemberId(member.id)}
+                    onClick={() => setActiveId(item.id)}
                     className={`relative w-full flex items-center justify-between rounded-xl px-3 py-2 text-left transition-colors cursor-pointer ${
                       isActive ? 'text-[#111111]' : 'text-neutral-400 hover:text-white'
                     }`}
@@ -425,13 +425,13 @@ export default function StudioBento() {
                           isActive ? 'text-[#111111]' : 'text-neutral-400'
                         }`}
                       >
-                        {member.name}
+                        {item.label}
                       </span>
                     </span>
 
                     {isActive && (
                       <span className="relative z-10 text-orange-500 text-sm" aria-hidden="true">
-                        ✏️
+                        ✦
                       </span>
                     )}
                   </button>
@@ -439,11 +439,11 @@ export default function StudioBento() {
               })}
             </div>
 
-            {/* Bottom Active Skills Details with AnimatePresence */}
+            {/* Bottom Active Focus Details with AnimatePresence */}
             <div>
               <AnimatePresence mode="wait">
                 <motion.div
-                  key={activeMember.id}
+                  key={activeHighlight.id}
                   initial={{ opacity: 0, y: 6 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -6 }}
@@ -452,8 +452,8 @@ export default function StudioBento() {
                 >
                   <span className="mt-1.5 w-2 h-2 rounded-full bg-[#22C55E] ring-3 ring-[#22C55E]/25 shrink-0" />
                   <div className="text-[12px] leading-snug">
-                    <p className="font-medium text-white">{activeMember.status}</p>
-                    <p className="text-neutral-400">{activeMember.role}</p>
+                    <p className="font-medium text-white">{activeHighlight.status}</p>
+                    <p className="text-neutral-400">{activeHighlight.detail}</p>
                   </div>
                 </motion.div>
               </AnimatePresence>
@@ -461,7 +461,7 @@ export default function StudioBento() {
               <motion.a
                 whileHover={{ scale: 1.04 }}
                 whileTap={{ scale: 0.96 }}
-                href="#changed"
+                href="#skills"
                 className="mt-4 inline-flex items-center rounded-full bg-white text-[#111111] px-4 py-2 text-[13px] font-medium hover:bg-neutral-200 transition-colors"
               >
                 {teamCard.buttonLabel}

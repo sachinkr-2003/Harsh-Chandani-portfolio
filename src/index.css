@@ -11,11 +11,6 @@
     margin: 0;
     overflow-x: hidden;
   }
-
-  .custom-cursor-active,
-  .custom-cursor-active * {
-    cursor: none !important;
-  }
 }
 
 @keyframes marqueeScroll {

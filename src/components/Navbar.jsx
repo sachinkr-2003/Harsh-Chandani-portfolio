@@ -72,24 +72,24 @@ export default function Navbar({ onOpenProject }) {
 
   return (
     <header className="relative w-full">
-      {/* Static top corners (padded below notch on <640px mobile) */}
+      {/* Static top corners (clean gap below fixed notch on <640px mobile) */}
       <motion.div
         initial={{ opacity: 0, y: -12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ type: 'spring', stiffness: 260, damping: 24 }}
-        className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-14 sm:pt-4 pb-2 flex items-center justify-between gap-2"
+        className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-[72px] sm:pt-4 pb-2 flex flex-wrap items-center justify-between gap-2"
       >
         <motion.a
           whileHover={{ scale: 1.04 }}
           href="#home"
-          className="text-[14px] sm:text-[15px] font-medium text-[#111111] tracking-tight"
+          className="text-[14px] sm:text-[15px] font-medium text-[#111111] tracking-tight shrink-0"
         >
           {siteConfig.greeting}
         </motion.a>
 
         <motion.div
           whileHover={{ scale: 1.03 }}
-          className="inline-flex items-center gap-2 rounded-full bg-[#DCFCE7] px-3 sm:px-3.5 py-1.5 text-[12px] sm:text-[13px] font-medium text-[#15803D]"
+          className="inline-flex items-center gap-2 rounded-full bg-[#DCFCE7] px-3 sm:px-3.5 py-1.5 text-[11px] sm:text-[13px] font-medium text-[#15803D] shrink-0"
         >
           <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#22C55E] opacity-75" />
@@ -100,7 +100,7 @@ export default function Navbar({ onOpenProject }) {
       </motion.div>
 
       {/* Fixed Top Center Dynamic Island Notch */}
-      <div className="fixed top-0 left-1/2 -translate-x-1/2 z-50 flex items-start justify-center pointer-events-none max-w-[calc(100vw-16px)]">
+      <div className="fixed top-0 left-1/2 -translate-x-1/2 z-50 flex items-start justify-center pointer-events-none w-max max-w-[calc(100vw-16px)]">
         <LayoutGroup id="notch-group">
           <motion.svg
             layout
